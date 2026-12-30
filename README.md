@@ -1,5 +1,7 @@
 # swipespace
 
+![A goldfish leaps from one water-filled monitor into the next](https://raw.githubusercontent.com/trieloff/swipespace/main/docs/hero.webp)
+
 Move the focused window — including native-fullscreen windows — to the
 neighbouring display in a given direction. Designed to be bound to gestures
 in BetterTouchTool.
